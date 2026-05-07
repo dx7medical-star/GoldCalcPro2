@@ -1,0 +1,33 @@
+{
+  "name": "CalculationHistory",
+  "type": "object",
+  "properties": {
+    "calc_type": {
+      "type": "string",
+      "enum": [
+        "sl_tp_risk",
+        "sl_tp_dollar",
+        "profit_loss",
+        "lot_calc"
+      ],
+      "description": "Type of calculation"
+    },
+    "inputs": {
+      "type": "object",
+      "description": "Input parameters used"
+    },
+    "outputs": {
+      "type": "object",
+      "description": "Calculated results"
+    },
+    "language": {
+      "type": "string",
+      "description": "Language used during calculation"
+    }
+  },
+  "required": [
+    "calc_type",
+    "inputs",
+    "outputs"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Subscription",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email of the subscribed user"
+    },
+    "plan_type": {
+      "type": "string",
+      "enum": [
+        "free",
+        "premium"
+      ],
+      "default": "free",
+      "description": "Subscription plan type"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "expired"
+      ],
+      "default": "active",
+      "description": "Current subscription status"
+    },
+    "start_date": {
+      "type": "string",
+      "description": "Subscription start date ISO string"
+    },
+    "end_date": {
+      "type": "string",
+      "description": "Subscription end date ISO string"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Admin notes"
+    }
+  },
+  "required": [
+    "user_email",
+    "plan_type",
+    "status",
+    "start_date",
+    "end_date"
+  ]
+}

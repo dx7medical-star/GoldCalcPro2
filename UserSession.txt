@@ -1,0 +1,47 @@
+{
+  "name": "UserSession",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email of the user"
+    },
+    "device_id": {
+      "type": "string",
+      "description": "Unique device fingerprint"
+    },
+    "user_agent": {
+      "type": "string",
+      "description": "Browser/device user agent"
+    },
+    "ip_address": {
+      "type": "string",
+      "description": "Last known IP address"
+    },
+    "first_login": {
+      "type": "string",
+      "description": "First login timestamp ISO string"
+    },
+    "last_seen": {
+      "type": "string",
+      "description": "Last active/heartbeat timestamp ISO string"
+    },
+    "last_logout": {
+      "type": "string",
+      "description": "Last logout timestamp ISO string"
+    },
+    "device_name": {
+      "type": "string",
+      "description": "Human-readable device name"
+    },
+    "is_online": {
+      "type": "boolean",
+      "description": "Whether the user is currently online",
+      "default": false
+    }
+  },
+  "required": [
+    "user_email",
+    "device_id"
+  ]
+}

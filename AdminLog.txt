@@ -1,0 +1,30 @@
+{
+  "name": "AdminLog",
+  "type": "object",
+  "properties": {
+    "admin_email": {
+      "type": "string",
+      "description": "Email of the admin who performed the action"
+    },
+    "action": {
+      "type": "string",
+      "description": "Action performed"
+    },
+    "target_user": {
+      "type": "string",
+      "description": "Target user email (if applicable)"
+    },
+    "details": {
+      "type": "string",
+      "description": "Additional details about the action"
+    },
+    "ip_address": {
+      "type": "string",
+      "description": "IP address of the admin"
+    }
+  },
+  "required": [
+    "admin_email",
+    "action"
+  ]
+}
